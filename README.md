@@ -3,13 +3,13 @@ Based in Stockholm · [harryyates.com](https://harryyates.com)
 <!-- INTRO_END -->
 
 <!-- WEATHER_START -->
-Stockholm 1° 🌫️ · London 13° ☁️
+Stockholm 3° 🌧️ · London 12° ☁️
 
-# 1°
-🌫️ **This afternoon, misty conditions with reduced visibility, feels like -3°, sunrise at 8:38 AM.**
+# 3°
+🌧️ **This morning, moderate rainfall with steady precipitation, feels like 1°, sunrise at 8:39 AM.**
 
-**↑** 2° **↓** -3° · Tomorrow: 🌧️ 3°  
-Week: ▁██▄▄▄▄ (1° to 3°)  
+**↑** 6° **↓** 2° · Tomorrow: 🌧️ 2°  
+Week: ▅▃▁█▃▅█ (1° to 4°)  
 **Rain** 100%
 <!-- WEATHER_END -->
 
