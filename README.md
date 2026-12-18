@@ -3,14 +3,14 @@ Based in Stockholm · [harryyates.com](https://harryyates.com)
 <!-- INTRO_END -->
 
 <!-- WEATHER_START -->
-Stockholm 3° ☁️ · London 8° ☁️
+Stockholm 4° ☁️ · London 9° ☁️
 
-# 3°
-☁️ **Tonight, overcast conditions with complete cloud cover, feels like 0°, sunrise at 8:40 AM.**
+# 4°
+☁️ **Tonight, overcast conditions with complete cloud cover, feels like 0°, sunrise at 8:41 AM.**
 
-**↑** 7° **↓** 2° · Tomorrow: ☁️ 4°  
-Week: ▁██▁██▁ (3° to 4°)  
-**Rain** 100%
+**↑** 6° **↓** 3° · Tomorrow: 🌧️ 4°  
+Week: ██▆█▆▁▂ (0° to 4°)  
+**Wind** 17 km/h W
 <!-- WEATHER_END -->
 
 <!-- WAKATIME_START -->
