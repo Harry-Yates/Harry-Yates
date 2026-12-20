@@ -6,10 +6,10 @@ Based in Stockholm · [harryyates.com](https://harryyates.com)
 Stockholm 4° ☁️ · London 8° ☁️
 
 # 4°
-☁️ **This afternoon, mostly cloudy with broken cloud formations, sunset at 2:47 PM.**
+☁️ **This evening, mostly cloudy with broken cloud formations, feels like 2°, sunrise at 8:42 AM.**
 
 **↑** 5° **↓** 2° · Tomorrow: 🌧️ 5°  
-Week: ▅█▃▃▅▁▅ (0° to 5°)  
+Week: ▄█▂▁▄▄▆ (1° to 5°)  
 **Rain** 100%
 <!-- WEATHER_END -->
 
