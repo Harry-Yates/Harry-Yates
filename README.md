@@ -6,11 +6,11 @@ Based in Stockholm · [harryyates.com](https://harryyates.com)
 Stockholm 5° 🌫️ · London 12° ☁️
 
 # 5°
-🌫️ **Tonight, misty conditions with reduced visibility, feels like 2°, sunrise at 8:45 AM.**
+🌫️ **This morning, misty conditions with reduced visibility, feels like 3°, sunrise at 8:45 AM.**
 
-**↑** 10° **↓** 5° · Tomorrow: ☁️ 6°  
-Week: █▅▃▁▂▄▃ (0° to 9°)  
-**Rain** 68%
+**↑** 9° **↓** 4° · Tomorrow: 🌧️ 6°  
+Week: █▅▃▁▃▄▂ (0° to 9°)  
+**Rain** 75%
 <!-- WEATHER_END -->
 
 <!-- WAKATIME_START -->
